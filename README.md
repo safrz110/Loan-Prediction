@@ -110,7 +110,7 @@ loan-prediction/
  Reproducibility
 
 
-git clone https://github.com/your-username/loan-prediction.git
+git clone https://github.com/safrz110/Loan-Prediction-Classification-Analysis.git
 pip install -r requirements.txt
 jupyter notebook
 
